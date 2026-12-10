@@ -25,6 +25,14 @@ themeButton.addEventListener("click", () => {
 
 setTheme("light");
 
+document.querySelectorAll("[data-dialog-target]").forEach((button) => {
+    const dialog = document.getElementById(button.dataset.dialogTarget);
+
+    if (dialog instanceof HTMLDialogElement) {
+        button.addEventListener("click", () => dialog.showModal());
+    }
+});
+
 const scrollReveal = ScrollReveal({
     distance: "40px",
     duration: 800,

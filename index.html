@@ -34,17 +34,55 @@
         <section id="projects">
             <h2>Projects</h2>
             <article class="card">
-                <h3>Spartalize</h3>
-                <p>Spartalize is an ambitious project aimed to change the way MSU Spartans socialize. While it is currently more proof of concept I am aiming to turn this into a deployed and continually supported website to hopefully integrate into Spartan life and culture. By using MSU NetID logins, students can add events as well as look at what others are hosting on the interactive map.</p>
+                <button class="card-popup" type="button" data-dialog-target="event-finder-details" aria-haspopup="dialog">
+                    <h3>MSU Spartan Club/Event Finder</h3>
+                    <p>Prototyping project tackling a student-focused problem with a student-first solution, aimed to engage with different parts of the MSU student body to make finding clubs and social gatherings easier for Spartans</p>
+                </button>
             </article>
             <article class="card">
-                <h3>CI/CD Pipeline</h3>
-                <p>A continuous integration and continuous deployment (CI/CD) pipeline project that automates the build, test, and deployment processes for software applications.</p>
+                <button class="card-popup" type="button" data-dialog-target="espn-details" aria-haspopup="dialog">
+                    <h3>ESPN App Rethink</h3>
+                    <p>As someone who follows various sports, sometimes I turn to the ESPN app to see the latest scores and stats. However, with the force-feeding of AI and company branded short-form content, the app has become a mess, and I challenged myself to make a small prototype of how I would change things for the better.</p>
+                </button>
             </article>
             <article class="card">
-                <h3>Network Scanner</h3>
-                <p>Python-based project to read and display network information.</p>
+                <button class="card-popup" type="button" data-dialog-target="scanner-details" aria-haspopup="dialog">
+                    <h3>Network Scanner</h3>
+                    <p>Python-based project to read and display network information.</p>
+                </button>
             </article>
+            <dialog id="event-finder-details" aria-labelledby="event-finder-details-title">
+                <form method="dialog">
+                    <button type="submit" aria-label="Close project details">Close</button>
+                </form>
+                <h3 id="event-finder-details-title">MSU Spartan Club/Event Finder</h3>
+                <h4>Overview</h4>
+                <p>Lorem Ipsum</p>
+                <h4>Case study</h4>
+                <p>Lorem Ipsum</p>
+            </dialog>
+
+            <dialog id="espn-details" aria-labelledby="espn-details-title">
+                <form method="dialog">
+                    <button type="submit" aria-label="Close project details">Close</button>
+                </form>
+                <h3 id="espn-details-title">ESPN App Rethink</h3>
+                <h4>Overview</h4>
+                <p>Lorem Ipsum.</p>
+                <h4>Case study</h4>
+                <p>Lorem Ipsum.</p>
+            </dialog>
+
+            <dialog id="scanner-details" aria-labelledby="scanner-details-title">
+                <form method="dialog">
+                    <button type="submit" aria-label="Close project details">Close</button>
+                </form>
+                <h3 id="scanner-details-title">Network Scanner</h3>
+                <h4>Overview</h4>
+                <p>Lorem Ipsum.</p>
+                <h4>Case study</h4>
+                <p>Lorem Ipsum.</p>
+            </dialog>
         </section>
         <section id="contacts">
             <h2>Contact Me</h2>
