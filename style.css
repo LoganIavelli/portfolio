@@ -272,6 +272,14 @@ h3 {
   color: var(--green);
 }
 
+h4 {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: normal;
+  color: var(--green);
+}
+
+
 footer {
   padding: 36px 20px 36px;
   text-align: center;
