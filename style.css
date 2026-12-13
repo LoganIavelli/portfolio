@@ -390,14 +390,10 @@ footer p {
 
 .card {
   margin: 24px 0;
-  padding: 24px 24px;
-  background: linear-gradient(180deg, var(--surface-start) 0%, var(--surface-end) 100%);
-  border: 6px solid var(--green);
-  border-radius: 18px;
-  box-shadow: 0 6px 12px rgba(29, 29, 27, 0.35);
+  padding: 0;
 }
 
-.card:hover {
+.card:hover .card-popup {
   transform: rotate(0deg) scale(1.02);
   box-shadow: 0 12px 20px rgba(29, 29, 27, 0.5);
 }
@@ -412,5 +408,20 @@ footer p {
   border-radius: 10px;
 }
 
+/*AI Disclosure: Give me the selector I would need to create a ruleset for so my buttons within the project sections seemlessly integrate into the cards.
+  AI Response: Use this scoped selector: #projects .card > .card-popup */
 
+#projects .card > .card-popup {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 24px;
+  background: linear-gradient(180deg, var(--surface-start) 0%, var(--surface-end) 100%);
+  border: 6px solid var(--green);
+  border-radius: 18px;
+  box-shadow: 0 6px 12px rgba(29, 29, 27, 0.35);
+  text-align: left;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
  
