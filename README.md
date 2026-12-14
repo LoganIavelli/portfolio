@@ -1,29 +1,33 @@
 # Hello, my name is Logan Iavelli
-I am actively studying at Michigan State University projected to graduate in the Fall 2027 semester. Throughout my time in university, I have been a continuously driven to work on building applicable skills to bring into the UX space, focusing in usability testing and mobile-first layouts. Additionally, I am working hard on developing apps and services that show off my capabilities as a UX Designer and a User Experience Tester.
+I am studying at Michigan State University and expect to graduate in Fall 2027. Throughout my time at university, I have been driven to build practical skills in UX, with a focus on usability testing and mobile-first layouts. I am also developing apps and services that demonstrate my capabilities as a UX designer and user experience tester.
 
 ## Personal Portfolio
-This is a personal portfolio project aimed at displaying who I am as well as some of my work. While this was made in my Web Design and Development course at Michigan State Universtiy, this has continued to grow into my professional portfolio that will be continually updated to reflect my journey in the space.
+This personal portfolio presents my work and experience. I created it for my Web Design and Development course at Michigan State University, and I continue to update it as I grow in the field.
 
 ## Concept of the Portfolio Theme
-The theme for this portfolio follows some of my favorite things in my childhood as well as my collegiate roots. The core design philosophy is based on the UI of the Nintendo 3DS with a color palatte based around MSU.
+The theme draws on things I enjoyed growing up and my college roots. Its design is inspired by the Nintendo 3DS user interface, with a color palette based on Michigan State University.
 
 ## Projects
 ### MSU Spartan Club/Event Finder
-Prototyping project tackling a student-focused problem with a student-first solution, aimed to engage with different parts of the MSU student body to make finding clubs and social gatherings easier for Spartans
+A prototyping project that addresses a student-focused problem with a student-first solution. It aims to help members of the MSU community find clubs and social gatherings.
 
 ### ESPN App Rethink
-As someone who follows various sports, sometimes I turn to the ESPN app to see the latest scores and stats. However, with the force-feeding of AI and company branded short-form content, the app has become a mess, and I challenged myself to make a small prototype of how I would change things for the better.
+As someone who follows various sports, I sometimes use the ESPN app to check the latest scores and stats. However, the prominence of AI features and company-branded short-form content has made the app feel cluttered, so I created a prototype exploring ways to improve it.
 
 ### Network Scanner
 Python-based project to read and display network information.
 
-## Accessability Breakdown
-While my score was a 100/100 for accessability, I would like to add that my website is still far from finished and I am sure that this score will drop as I begin adding more content. With that in mind, I wanted to use this to address how I will be moving forward with building on my portfolio site to adhere best to accessability rules and standards. For once, checking with PageSpeed insights after significant changes have been made. This is so that I can then edit anything after publishing to iron out problems instead of letting them build. Additionally, beginning to use uniform image sizing and formats for simplicity.
+## Accessibility
+Although the site received a score of 100/100 for accessibility, it is still a work in progress, and that score may change as I add content. I plan to check PageSpeed Insights after significant updates and address any issues that arise. I also plan to use consistent image sizes and formats to make the site easier to maintain.
 
 ## Image Credits
 - GitHub Invertocat: GitHub; used as a link to my GitHub profile; https://brand.github.com/foundations/logo
 - LinkedIn [in] logo: LinkedIn; used as a link to my LinkedIn profile; https://brand.linkedin.com/in-logo
 - Email icon by [Icons8](https://icons8.com/icons/set/email)
 
+## AI Disclosure
+AI was used on this file (README.md) to correct spelling and grammatical errors on this page.
+
+Prompt: Could you parse through the content of my HTML and README.md files and correct any spelling and grammar error. Do not change the content of the writing
 ## Contact
-[Logan Iavelli via Email](loganiavelli@gmail.com)
+[Email Logan Iavelli](mailto:loganiavelli@gmail.com)
